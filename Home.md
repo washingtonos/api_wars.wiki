@@ -1,1 +1,1 @@
-Welcome to the api_wars wiki!
+[Seguir para escopo!](https://github.com/washingtonos/api_wars/wiki/Como-usar-os-servi%C3%A7os-%3F)
