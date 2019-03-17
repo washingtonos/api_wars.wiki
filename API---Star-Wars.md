@@ -1,1 +1,0 @@
-[Seguir para escopo!](https://github.com/washingtonos/api_wars/wiki/Teste-B2W)
